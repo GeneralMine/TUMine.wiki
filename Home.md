@@ -6,6 +6,6 @@ The Plugin is developed by two computer science studtens at TUM. If you want to 
 
 ### Features
 
-* ShopKeepers
+* [ShopKeepers](https://github.com/GeneralMine/TUMine/wiki/ShopKeepers)
 * Skills (tbd)
 * Towns (tbd)
