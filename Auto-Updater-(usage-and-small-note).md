@@ -13,7 +13,7 @@ The 'Auto Updater' does NOT perform updates on its own. It does not listen to an
 # Version Format
 The only difference to [semver](https://semver.org): 
 
-Additional flags are not supported, maybe in the future. Feel free to change that, versioning and comparison of those is handled in `ga.tumgaming.tumine.autoupdater.Version`.
+Additional flags are not yet supported. Feel free to change that, versioning and comparison of those is handled in `ga.tumgaming.tumine.autoupdater.Version`.
 
 So only use `MAJOR.MINOR.PATCH` for now.
 
