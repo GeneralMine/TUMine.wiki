@@ -7,8 +7,7 @@ The 'Auto Updater' does NOT perform updates on its own. It does not listen to an
 - standardized storing of new versions of the plugin([jump](#where-to-put-new-versions))
 
 # File Naming Convention
-`int x, y, z` are placeholders for major, minor and patch. The name should be `tumine-x.y.z.jar`. `tumine` can actually be changed to something else, which cannot contain `-`.
-
+`int x, y, z` are placeholders for major, minor and patch. The name should be `tumine-x.y.z.jar`, it could be changed, but that is up to the team to decide. For now, please keep it like `tumine-x.y.z.jar`. The main/running plugin's file name must begin with `tumine`.
 
 # Version Format
 The only difference to [semver](https://semver.org): 
@@ -24,7 +23,7 @@ In the data folder of the TUMine plugin, basically:
 - test-server
   - server.jar
   - plugins
-    - TUMine.jar
-    - TUMine
+    - tumine.jar
+    - tumine
       - tumine-1.2.3.jar
 ```
